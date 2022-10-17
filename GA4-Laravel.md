@@ -42,9 +42,6 @@ Add Helperpack tu progect run composer command
 </code></pre>
 
 <p>Once the package has been installed, you can publish the config file using.</p>
-<pre class="notranslate"><code>Wpdew\HelperPack\LaravelWpdewServiceProvider::class,
-</code></pre>
-<p>Run vendor publish</p>
 <pre class="notranslate"><code>php artisan vendor:publish --provider="Wpdew\HelperPack\LaravelWpdewServiceProvider" --tag="config"
 </code></pre>
 
