@@ -49,12 +49,12 @@ Add Helperpack tu progect run composer command
 <pre><span class="pl-ent">&lt;?php</span>
 
 <span class="pl-k">return</span> [
-    <span class="pl-c">/*</span>
-<span class="pl-c">     * The property id of which you want to display data.</span>
-<span class="pl-c">     */</span>
-    <span class="pl-s">'MEASUREMENT_ID'</span> =&gt; <span class="pl-s">'XXXXXXXXX'</span>,
+<span class="pl-c">/*</span>
+<span class="pl-c">  * The property id of which you want to display data.</span>
+<span class="pl-c">*/</span>
+<span class="pl-s">'MEASUREMENT_ID'</span> =&gt; <span class="pl-s">'XXXXXXXXX'</span>,
 
-    <span class="pl-c">/*</span>
+<span class="pl-c">/*</span>
 <span class="pl-c">     * Path to the client secret json file.</span>
 <span class="pl-c">     */</span>
     <span class="pl-s">'GOOGLE_APPLICATION_CREDENTIALS'</span> =&gt;  storage_path(<span class="pl-s">'app/analytics/service-account-credentials.json'</span>)),
