@@ -38,6 +38,6 @@
 <p>
 Add Helperpack tu progect run composer command
 </p>
-```
-composer require wpdew/helperpack
-```
+<pre class="notranslate"><code>composer require wpdew/helperpack
+</code></pre>
+
