@@ -67,8 +67,8 @@ $analitycs = new WpdewGa4;
     'start_date' => '7daysAgo', //7daysAgo, 30daysAgo,
     'end_date' => 'today',
     'metric' => 'activeUsers' //screenPageViews
- ];
- $full = $analitycs->FullParamMetriksLaravel($getdata_user_fool);
+];
+$full = $analitycs->FullParamMetriksLaravel($getdata_user_fool);
 </code></pre>
 
 
