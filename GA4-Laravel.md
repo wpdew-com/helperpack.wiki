@@ -40,10 +40,8 @@ Add Helperpack tu progect run composer command
 </p>
 <pre class="notranslate"><code>composer require wpdew/helperpack
 </code></pre>
-<p>Run install</p>
-<pre class="notranslate"><code>composer update
-</code></pre>
-<p>Register to ServiceProvider</p>
+
+<p>Once the package has been installed, you can publish the config file using.</p>
 <pre class="notranslate"><code>Wpdew\HelperPack\LaravelWpdewServiceProvider::class,
 </code></pre>
 <p>Run vendor publish</p>
